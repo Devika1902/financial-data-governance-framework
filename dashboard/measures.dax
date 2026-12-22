@@ -1,0 +1,13 @@
+// Create these measures in the FinBridgeQuality table.
+Quality Score % = DIVIDE(SUM(FinBridgeQuality[passed]), SUM(FinBridgeQuality[total]))
+Failed Checks = SUM(FinBridgeQuality[failed])
+Applicable Checks = SUM(FinBridgeQuality[total])
+
+// Import cde_register as CDE and issues as Issues.
+Ownership Coverage % = DIVIDE(COUNTROWS(FILTER(CDE, NOT ISBLANK(CDE[owner]))), COUNTROWS(CDE))
+Open Issues = COUNTROWS(FILTER(Issues, Issues[status] <> "Closed"))
+SLA Compliance % =
+    DIVIDE(
+        COUNTROWS(FILTER(Issues, Issues[status] = "Closed" && Issues[resolved_at] <= Issues[due_at])),
+        COUNTROWS(FILTER(Issues, Issues[status] = "Closed"))
+    )

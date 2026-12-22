@@ -1,0 +1,2592 @@
+{
+  "inventory": {
+    "headers": [
+      "dataset",
+      "field",
+      "data_type",
+      "mandatory",
+      "definition",
+      "source_system",
+      "domain"
+    ],
+    "rows": [
+      [
+        "accounts",
+        "account_id",
+        "TEXT",
+        1,
+        "Reference identifying a client securities account",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "account_status",
+        "TEXT",
+        1,
+        "Current operational status of the account",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "account_type",
+        "TEXT",
+        1,
+        "Category of the client account",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "base_currency",
+        "TEXT",
+        1,
+        "Default reporting currency of the account",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "client_id",
+        "TEXT",
+        1,
+        "Unique reference identifying a client",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "closed_date",
+        "TEXT",
+        0,
+        "Date the account was closed when applicable",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "custody_market",
+        "TEXT",
+        1,
+        "Market in which assets are held in custody",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "opened_date",
+        "TEXT",
+        1,
+        "Date the account was opened",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "opening_currency",
+        "TEXT",
+        1,
+        "Currency used at account opening",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "restriction_flag",
+        "INTEGER",
+        1,
+        "Indicator of an account restriction",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "review_frequency",
+        "TEXT",
+        1,
+        "Frequency of account review",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "row_id",
+        "INTEGER",
+        1,
+        "Internal immutable ingestion row reference",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "service_tier",
+        "TEXT",
+        1,
+        "Service level assigned to an account",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "settlement_method",
+        "TEXT",
+        1,
+        "Method used to settle securities movements",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "statement_frequency",
+        "TEXT",
+        1,
+        "Frequency of account statements",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "accounts",
+        "updated_at",
+        "TEXT",
+        1,
+        "Date of the latest source record update",
+        "Account Ledger",
+        "Risk Management"
+      ],
+      [
+        "clients",
+        "classification",
+        "TEXT",
+        1,
+        "Client segment used for service reporting",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "client_id",
+        "TEXT",
+        1,
+        "Unique reference identifying a client",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "client_name",
+        "TEXT",
+        1,
+        "Registered or synthetic display name of the client",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "client_status",
+        "TEXT",
+        1,
+        "Current operational status of the client",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "country",
+        "TEXT",
+        1,
+        "Two-letter country of client registration",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "email",
+        "TEXT",
+        0,
+        "Contact email address for client communications",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "kyc_status",
+        "TEXT",
+        1,
+        "Status of client due diligence review",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "legal_form",
+        "TEXT",
+        1,
+        "Legal form of the client entity",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "onboard_date",
+        "TEXT",
+        1,
+        "Date the client joined the institution",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "phone",
+        "TEXT",
+        0,
+        "Telephone contact for the client",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "region",
+        "TEXT",
+        1,
+        "Geographic reporting region",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "residency",
+        "TEXT",
+        1,
+        "Country of tax residence",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "review_date",
+        "TEXT",
+        1,
+        "Date of the latest due diligence review",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "risk_band",
+        "TEXT",
+        1,
+        "Internal client risk category",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "row_id",
+        "INTEGER",
+        1,
+        "Internal immutable ingestion row reference",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "clients",
+        "updated_at",
+        "TEXT",
+        1,
+        "Date of the latest source record update",
+        "Client Management System",
+        "Client Management"
+      ],
+      [
+        "securities",
+        "active_flag",
+        "INTEGER",
+        1,
+        "Indicator that the record is active",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "asset_class",
+        "TEXT",
+        1,
+        "Broad asset category of the security",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "coupon_rate",
+        "REAL",
+        1,
+        "Annual coupon rate as a decimal",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "currency",
+        "TEXT",
+        1,
+        "Currency denomination using an approved three-letter code",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "isin",
+        "TEXT",
+        1,
+        "International identifier for a security",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "issue_date",
+        "TEXT",
+        1,
+        "Date the security was issued",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "issuer",
+        "TEXT",
+        1,
+        "Entity issuing the security",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "lei",
+        "TEXT",
+        1,
+        "Synthetic legal entity reference of the issuer",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "listing_market",
+        "TEXT",
+        1,
+        "Market on which the instrument is listed",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "lot_size",
+        "INTEGER",
+        1,
+        "Standard number of units in a trading lot",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "maturity_date",
+        "TEXT",
+        0,
+        "Date a term security reaches maturity",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "rating",
+        "TEXT",
+        1,
+        "Internal credit rating of the instrument",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "row_id",
+        "INTEGER",
+        1,
+        "Internal immutable ingestion row reference",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "security_name",
+        "TEXT",
+        1,
+        "Descriptive name of the security",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "security_type",
+        "TEXT",
+        1,
+        "Category of financial instrument",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "settlement_cycle",
+        "INTEGER",
+        1,
+        "Expected settlement cycle in business days",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "securities",
+        "updated_at",
+        "TEXT",
+        1,
+        "Date of the latest source record update",
+        "Securities Reference System",
+        "Securities Operations"
+      ],
+      [
+        "settlements",
+        "cash_reference",
+        "TEXT",
+        1,
+        "Reference for the associated cash movement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "currency",
+        "TEXT",
+        1,
+        "Currency denomination using an approved three-letter code",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "failure_reason",
+        "TEXT",
+        0,
+        "Reason category for a failed settlement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "market",
+        "TEXT",
+        1,
+        "Market responsible for processing the record",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "net_amount",
+        "REAL",
+        1,
+        "Cash amount after applicable fees",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "processing_batch",
+        "TEXT",
+        1,
+        "Reference to the processing batch",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "reconciled_flag",
+        "INTEGER",
+        1,
+        "Indicator that cash and securities have been reconciled",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "reconciliation_date",
+        "TEXT",
+        0,
+        "Date reconciliation was completed",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "row_id",
+        "INTEGER",
+        1,
+        "Internal immutable ingestion row reference",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "scheduled_date",
+        "TEXT",
+        1,
+        "Contractual date scheduled for settlement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "securities_reference",
+        "TEXT",
+        1,
+        "Reference for the associated securities movement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "settlement_amount",
+        "REAL",
+        1,
+        "Cash amount recorded for settlement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "settlement_date",
+        "TEXT",
+        1,
+        "Date on which settlement is completed",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "settlement_id",
+        "TEXT",
+        1,
+        "Unique reference identifying a settlement record",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "settlement_status",
+        "TEXT",
+        1,
+        "Operational status of settlement",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "transaction_id",
+        "TEXT",
+        1,
+        "Business reference identifying a trade",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "settlements",
+        "updated_at",
+        "TEXT",
+        1,
+        "Date of the latest source record update",
+        "Settlement System",
+        "Finance"
+      ],
+      [
+        "trades",
+        "account_id",
+        "TEXT",
+        1,
+        "Reference identifying a client securities account",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "broker_id",
+        "TEXT",
+        1,
+        "Reference identifying the executing broker",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "client_id",
+        "TEXT",
+        1,
+        "Unique reference identifying a client",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "currency",
+        "TEXT",
+        1,
+        "Currency denomination using an approved three-letter code",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "fee_amount",
+        "REAL",
+        1,
+        "Fees charged for processing a trade",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "isin",
+        "TEXT",
+        1,
+        "International identifier for a security",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "notional",
+        "REAL",
+        1,
+        "Gross economic value before fees",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "order_reference",
+        "TEXT",
+        1,
+        "Reference to the originating order",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "price",
+        "REAL",
+        1,
+        "Price per security unit in trade currency",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "quantity",
+        "INTEGER",
+        1,
+        "Number of security units traded",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "row_id",
+        "INTEGER",
+        1,
+        "Internal immutable ingestion row reference",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "side",
+        "TEXT",
+        1,
+        "Direction of the trade from the client perspective",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "trade_channel",
+        "TEXT",
+        1,
+        "Channel through which the trade was submitted",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "trade_date",
+        "TEXT",
+        1,
+        "Date on which a securities transaction is executed",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "trade_status",
+        "TEXT",
+        1,
+        "Current processing status of a trade",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "transaction_amount",
+        "REAL",
+        1,
+        "Monetary value of a trade before fees",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "transaction_id",
+        "TEXT",
+        1,
+        "Business reference identifying a trade",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "updated_at",
+        "TEXT",
+        1,
+        "Date of the latest source record update",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "value_date",
+        "TEXT",
+        1,
+        "Contractual value date for a transaction",
+        "Trading System",
+        "Securities Operations"
+      ],
+      [
+        "trades",
+        "venue",
+        "TEXT",
+        1,
+        "Execution venue for a trade",
+        "Trading System",
+        "Securities Operations"
+      ]
+    ]
+  },
+  "glossary": {
+    "headers": [
+      "term",
+      "definition",
+      "domain"
+    ],
+    "rows": [
+      [
+        "Account Id",
+        "Reference identifying a client securities account",
+        "Securities Operations"
+      ],
+      [
+        "Account Status",
+        "Current operational status of the account",
+        "Risk Management"
+      ],
+      [
+        "Account Type",
+        "Category of the client account",
+        "Risk Management"
+      ],
+      [
+        "Active Flag",
+        "Indicator that the record is active",
+        "Securities Operations"
+      ],
+      [
+        "Asset Class",
+        "Broad asset category of the security",
+        "Securities Operations"
+      ],
+      [
+        "Base Currency",
+        "Default reporting currency of the account",
+        "Risk Management"
+      ],
+      [
+        "Broker Id",
+        "Reference identifying the executing broker",
+        "Securities Operations"
+      ],
+      [
+        "Cash Reference",
+        "Reference for the associated cash movement",
+        "Finance"
+      ],
+      [
+        "Classification",
+        "Client segment used for service reporting",
+        "Client Management"
+      ],
+      [
+        "Client Id",
+        "Unique reference identifying a client",
+        "Client Management"
+      ],
+      [
+        "Client Name",
+        "Registered or synthetic display name of the client",
+        "Client Management"
+      ],
+      [
+        "Client Status",
+        "Current operational status of the client",
+        "Client Management"
+      ],
+      [
+        "Closed Date",
+        "Date the account was closed when applicable",
+        "Risk Management"
+      ],
+      [
+        "Country",
+        "Two-letter country of client registration",
+        "Risk Management"
+      ],
+      [
+        "Coupon Rate",
+        "Annual coupon rate as a decimal",
+        "Securities Operations"
+      ],
+      [
+        "Currency",
+        "Currency denomination using an approved three-letter code",
+        "Securities Operations"
+      ],
+      [
+        "Custody Market",
+        "Market in which assets are held in custody",
+        "Risk Management"
+      ],
+      [
+        "Email",
+        "Contact email address for client communications",
+        "Client Management"
+      ],
+      [
+        "Failure Reason",
+        "Reason category for a failed settlement",
+        "Finance"
+      ],
+      [
+        "Fee Amount",
+        "Fees charged for processing a trade",
+        "Securities Operations"
+      ],
+      [
+        "Isin",
+        "International identifier for a security",
+        "Securities Operations"
+      ],
+      [
+        "Issue Date",
+        "Date the security was issued",
+        "Securities Operations"
+      ],
+      [
+        "Issuer",
+        "Entity issuing the security",
+        "Securities Operations"
+      ],
+      [
+        "Kyc Status",
+        "Status of client due diligence review",
+        "Compliance"
+      ],
+      [
+        "Legal Form",
+        "Legal form of the client entity",
+        "Client Management"
+      ],
+      [
+        "Lei",
+        "Synthetic legal entity reference of the issuer",
+        "Securities Operations"
+      ],
+      [
+        "Listing Market",
+        "Market on which the instrument is listed",
+        "Securities Operations"
+      ],
+      [
+        "Lot Size",
+        "Standard number of units in a trading lot",
+        "Securities Operations"
+      ],
+      [
+        "Market",
+        "Market responsible for processing the record",
+        "Finance"
+      ],
+      [
+        "Maturity Date",
+        "Date a term security reaches maturity",
+        "Securities Operations"
+      ],
+      [
+        "Net Amount",
+        "Cash amount after applicable fees",
+        "Finance"
+      ],
+      [
+        "Notional",
+        "Gross economic value before fees",
+        "Securities Operations"
+      ],
+      [
+        "Onboard Date",
+        "Date the client joined the institution",
+        "Client Management"
+      ],
+      [
+        "Opened Date",
+        "Date the account was opened",
+        "Risk Management"
+      ],
+      [
+        "Opening Currency",
+        "Currency used at account opening",
+        "Risk Management"
+      ],
+      [
+        "Order Reference",
+        "Reference to the originating order",
+        "Securities Operations"
+      ],
+      [
+        "Phone",
+        "Telephone contact for the client",
+        "Client Management"
+      ],
+      [
+        "Price",
+        "Price per security unit in trade currency",
+        "Securities Operations"
+      ],
+      [
+        "Processing Batch",
+        "Reference to the processing batch",
+        "Finance"
+      ],
+      [
+        "Quantity",
+        "Number of security units traded",
+        "Securities Operations"
+      ],
+      [
+        "Rating",
+        "Internal credit rating of the instrument",
+        "Securities Operations"
+      ],
+      [
+        "Reconciled Flag",
+        "Indicator that cash and securities have been reconciled",
+        "Finance"
+      ],
+      [
+        "Reconciliation Date",
+        "Date reconciliation was completed",
+        "Finance"
+      ],
+      [
+        "Region",
+        "Geographic reporting region",
+        "Client Management"
+      ],
+      [
+        "Residency",
+        "Country of tax residence",
+        "Client Management"
+      ],
+      [
+        "Restriction Flag",
+        "Indicator of an account restriction",
+        "Risk Management"
+      ],
+      [
+        "Review Date",
+        "Date of the latest due diligence review",
+        "Client Management"
+      ],
+      [
+        "Review Frequency",
+        "Frequency of account review",
+        "Risk Management"
+      ],
+      [
+        "Risk Band",
+        "Internal client risk category",
+        "Risk Management"
+      ],
+      [
+        "Row Id",
+        "Internal immutable ingestion row reference",
+        "Client Management"
+      ],
+      [
+        "Scheduled Date",
+        "Contractual date scheduled for settlement",
+        "Finance"
+      ],
+      [
+        "Securities Reference",
+        "Reference for the associated securities movement",
+        "Finance"
+      ],
+      [
+        "Security Name",
+        "Descriptive name of the security",
+        "Securities Operations"
+      ],
+      [
+        "Security Type",
+        "Category of financial instrument",
+        "Securities Operations"
+      ],
+      [
+        "Service Tier",
+        "Service level assigned to an account",
+        "Risk Management"
+      ],
+      [
+        "Settlement Amount",
+        "Cash amount recorded for settlement",
+        "Finance"
+      ],
+      [
+        "Settlement Cycle",
+        "Expected settlement cycle in business days",
+        "Securities Operations"
+      ],
+      [
+        "Settlement Date",
+        "Date on which settlement is completed",
+        "Finance"
+      ],
+      [
+        "Settlement Id",
+        "Unique reference identifying a settlement record",
+        "Finance"
+      ],
+      [
+        "Settlement Method",
+        "Method used to settle securities movements",
+        "Risk Management"
+      ],
+      [
+        "Settlement Status",
+        "Operational status of settlement",
+        "Finance"
+      ],
+      [
+        "Side",
+        "Direction of the trade from the client perspective",
+        "Securities Operations"
+      ],
+      [
+        "Statement Frequency",
+        "Frequency of account statements",
+        "Risk Management"
+      ],
+      [
+        "Trade Channel",
+        "Channel through which the trade was submitted",
+        "Securities Operations"
+      ],
+      [
+        "Trade Date",
+        "Date on which a securities transaction is executed",
+        "Securities Operations"
+      ],
+      [
+        "Trade Status",
+        "Current processing status of a trade",
+        "Securities Operations"
+      ],
+      [
+        "Transaction Amount",
+        "Monetary value of a trade before fees",
+        "Securities Operations"
+      ],
+      [
+        "Transaction Id",
+        "Business reference identifying a trade",
+        "Securities Operations"
+      ],
+      [
+        "Updated At",
+        "Date of the latest source record update",
+        "Client Management"
+      ],
+      [
+        "Value Date",
+        "Contractual value date for a transaction",
+        "Securities Operations"
+      ],
+      [
+        "Venue",
+        "Execution venue for a trade",
+        "Securities Operations"
+      ]
+    ]
+  },
+  "cde_register": {
+    "headers": [
+      "dataset",
+      "field",
+      "regulatory",
+      "financial",
+      "operational",
+      "reporting",
+      "score",
+      "classification",
+      "owner",
+      "steward",
+      "threshold"
+    ],
+    "rows": [
+      [
+        "accounts",
+        "account_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "account_status",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "base_currency",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "client_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        100.0
+      ],
+      [
+        "clients",
+        "client_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Client Management Head",
+        "Client Management Data Steward",
+        100.0
+      ],
+      [
+        "clients",
+        "client_status",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Client Management Head",
+        "Client Management Data Steward",
+        99.9
+      ],
+      [
+        "clients",
+        "country",
+        5,
+        4,
+        4,
+        4,
+        4.3,
+        "Critical",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "clients",
+        "kyc_status",
+        5,
+        4,
+        4,
+        4,
+        4.3,
+        "Critical",
+        "Compliance Head",
+        "Compliance Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "currency",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "isin",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "securities",
+        "issuer",
+        5,
+        4,
+        4,
+        4,
+        4.3,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "security_type",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "reconciled_flag",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "settlement_amount",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Finance Head",
+        "Finance Data Steward",
+        100.0
+      ],
+      [
+        "settlements",
+        "settlement_date",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "settlement_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "transaction_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "account_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "client_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "trades",
+        "isin",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "trades",
+        "price",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "quantity",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "trade_date",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "transaction_amount",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "transaction_id",
+        5,
+        5,
+        4,
+        4,
+        4.6,
+        "Critical",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ]
+    ]
+  },
+  "raci": {
+    "headers": [
+      "activity",
+      "domain_owner",
+      "data_steward",
+      "data_custodian",
+      "governance_office"
+    ],
+    "rows": [
+      [
+        "Approve critical data elements",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Approve glossary changes",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Approve issue closure",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Approve quality thresholds",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Assess criticality",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Assign data ownership",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Correct business data",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Correct technical defects",
+        "I",
+        "C",
+        "R",
+        "A"
+      ],
+      [
+        "Define business terminology",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Document lineage",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Escalate overdue issues",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Implement quality rules",
+        "I",
+        "C",
+        "R",
+        "A"
+      ],
+      [
+        "Investigate quality issues",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Maintain inventory",
+        "A",
+        "R",
+        "C",
+        "C"
+      ],
+      [
+        "Revalidate corrections",
+        "I",
+        "C",
+        "R",
+        "A"
+      ],
+      [
+        "Review access to registers",
+        "C",
+        "R",
+        "I",
+        "A"
+      ],
+      [
+        "Review governance performance",
+        "C",
+        "R",
+        "I",
+        "A"
+      ],
+      [
+        "Run quality checks",
+        "I",
+        "C",
+        "R",
+        "A"
+      ]
+    ]
+  },
+  "lineage": {
+    "headers": [
+      "dataset",
+      "field",
+      "source_system",
+      "transformation",
+      "target",
+      "report"
+    ],
+    "rows": [
+      [
+        "accounts",
+        "account_id",
+        "Account Ledger",
+        "Trim and uppercase code",
+        "canonical_accounts.account_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "account_status",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.account_status",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "account_type",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.account_type",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "base_currency",
+        "Account Ledger",
+        "Trim and uppercase code",
+        "canonical_accounts.base_currency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "client_id",
+        "Account Ledger",
+        "Trim and uppercase code",
+        "canonical_accounts.client_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "closed_date",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.closed_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "custody_market",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.custody_market",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "opened_date",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.opened_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "opening_currency",
+        "Account Ledger",
+        "Trim and uppercase code",
+        "canonical_accounts.opening_currency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "restriction_flag",
+        "Account Ledger",
+        "Cast to integer",
+        "canonical_accounts.restriction_flag",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "review_frequency",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.review_frequency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "row_id",
+        "Account Ledger",
+        "Cast to integer",
+        "canonical_accounts.row_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "service_tier",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.service_tier",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "settlement_method",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.settlement_method",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "statement_frequency",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.statement_frequency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "accounts",
+        "updated_at",
+        "Account Ledger",
+        "Trim surrounding whitespace",
+        "canonical_accounts.updated_at",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "classification",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.classification",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "client_id",
+        "Client Management System",
+        "Trim and uppercase code",
+        "canonical_clients.client_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "client_name",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.client_name",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "client_status",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.client_status",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "country",
+        "Client Management System",
+        "Trim and uppercase code",
+        "canonical_clients.country",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "email",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.email",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "kyc_status",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.kyc_status",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "legal_form",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.legal_form",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "onboard_date",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.onboard_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "phone",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.phone",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "region",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.region",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "residency",
+        "Client Management System",
+        "Trim and uppercase code",
+        "canonical_clients.residency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "review_date",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.review_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "risk_band",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.risk_band",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "row_id",
+        "Client Management System",
+        "Cast to integer",
+        "canonical_clients.row_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "clients",
+        "updated_at",
+        "Client Management System",
+        "Trim surrounding whitespace",
+        "canonical_clients.updated_at",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "active_flag",
+        "Securities Reference System",
+        "Cast to integer",
+        "canonical_securities.active_flag",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "asset_class",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.asset_class",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "coupon_rate",
+        "Securities Reference System",
+        "Round to two decimal places",
+        "canonical_securities.coupon_rate",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "currency",
+        "Securities Reference System",
+        "Trim and uppercase code",
+        "canonical_securities.currency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "isin",
+        "Securities Reference System",
+        "Trim and uppercase code",
+        "canonical_securities.isin",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "issue_date",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.issue_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "issuer",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.issuer",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "lei",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.lei",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "listing_market",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.listing_market",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "lot_size",
+        "Securities Reference System",
+        "Cast to integer",
+        "canonical_securities.lot_size",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "maturity_date",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.maturity_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "rating",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.rating",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "row_id",
+        "Securities Reference System",
+        "Cast to integer",
+        "canonical_securities.row_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "security_name",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.security_name",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "security_type",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.security_type",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "settlement_cycle",
+        "Securities Reference System",
+        "Cast to integer",
+        "canonical_securities.settlement_cycle",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "securities",
+        "updated_at",
+        "Securities Reference System",
+        "Trim surrounding whitespace",
+        "canonical_securities.updated_at",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "cash_reference",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.cash_reference",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "currency",
+        "Settlement System",
+        "Trim and uppercase code",
+        "canonical_settlements.currency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "failure_reason",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.failure_reason",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "market",
+        "Settlement System",
+        "Trim and uppercase code",
+        "canonical_settlements.market",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "net_amount",
+        "Settlement System",
+        "Round to two decimal places",
+        "canonical_settlements.net_amount",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "processing_batch",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.processing_batch",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "reconciled_flag",
+        "Settlement System",
+        "Cast to integer",
+        "canonical_settlements.reconciled_flag",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "reconciliation_date",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.reconciliation_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "row_id",
+        "Settlement System",
+        "Cast to integer",
+        "canonical_settlements.row_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "scheduled_date",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.scheduled_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "securities_reference",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.securities_reference",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "settlement_amount",
+        "Settlement System",
+        "Round to two decimal places",
+        "canonical_settlements.settlement_amount",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "settlement_date",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.settlement_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "settlement_id",
+        "Settlement System",
+        "Trim and uppercase code",
+        "canonical_settlements.settlement_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "settlement_status",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.settlement_status",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "transaction_id",
+        "Settlement System",
+        "Trim and uppercase code",
+        "canonical_settlements.transaction_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "settlements",
+        "updated_at",
+        "Settlement System",
+        "Trim surrounding whitespace",
+        "canonical_settlements.updated_at",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "account_id",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.account_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "broker_id",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.broker_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "client_id",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.client_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "currency",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.currency",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "fee_amount",
+        "Trading System",
+        "Round to two decimal places",
+        "canonical_trades.fee_amount",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "isin",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.isin",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "notional",
+        "Trading System",
+        "Round to two decimal places",
+        "canonical_trades.notional",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "order_reference",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.order_reference",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "price",
+        "Trading System",
+        "Round to two decimal places",
+        "canonical_trades.price",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "quantity",
+        "Trading System",
+        "Cast to integer",
+        "canonical_trades.quantity",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "row_id",
+        "Trading System",
+        "Cast to integer",
+        "canonical_trades.row_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "side",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.side",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "trade_channel",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.trade_channel",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "trade_date",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.trade_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "trade_status",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.trade_status",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "transaction_amount",
+        "Trading System",
+        "Round to two decimal places",
+        "canonical_trades.transaction_amount",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "transaction_id",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.transaction_id",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "updated_at",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.updated_at",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "value_date",
+        "Trading System",
+        "Trim surrounding whitespace",
+        "canonical_trades.value_date",
+        "Governance inventory / financial overview"
+      ],
+      [
+        "trades",
+        "venue",
+        "Trading System",
+        "Trim and uppercase code",
+        "canonical_trades.venue",
+        "Governance inventory / financial overview"
+      ]
+    ]
+  },
+  "run_metrics": {
+    "headers": [
+      "run_id",
+      "elapsed_seconds",
+      "injected",
+      "detected",
+      "detection_rate",
+      "gx_validated"
+    ],
+    "rows": [
+      [
+        "build",
+        14.141213899943978,
+        26000,
+        25821,
+        0.9931153846153846,
+        1
+      ]
+    ]
+  },
+  "data_ownership": {
+    "headers": [
+      "dataset",
+      "field",
+      "owner",
+      "steward",
+      "threshold"
+    ],
+    "rows": [
+      [
+        "accounts",
+        "account_id",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "account_status",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "base_currency",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "accounts",
+        "client_id",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        100.0
+      ],
+      [
+        "clients",
+        "client_id",
+        "Client Management Head",
+        "Client Management Data Steward",
+        100.0
+      ],
+      [
+        "clients",
+        "client_status",
+        "Client Management Head",
+        "Client Management Data Steward",
+        99.9
+      ],
+      [
+        "clients",
+        "country",
+        "Risk Management Head",
+        "Risk Management Data Steward",
+        99.9
+      ],
+      [
+        "clients",
+        "kyc_status",
+        "Compliance Head",
+        "Compliance Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "currency",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "isin",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "securities",
+        "issuer",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "securities",
+        "security_type",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "reconciled_flag",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "settlement_amount",
+        "Finance Head",
+        "Finance Data Steward",
+        100.0
+      ],
+      [
+        "settlements",
+        "settlement_date",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "settlement_id",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "settlements",
+        "transaction_id",
+        "Finance Head",
+        "Finance Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "account_id",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "client_id",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "trades",
+        "isin",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        100.0
+      ],
+      [
+        "trades",
+        "price",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "quantity",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "trade_date",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "transaction_amount",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ],
+      [
+        "trades",
+        "transaction_id",
+        "Securities Operations Head",
+        "Securities Operations Data Steward",
+        99.9
+      ]
+    ]
+  },
+  "summary": {
+    "records": 130000,
+    "quality": 0.9602528301886792,
+    "issues": 53265,
+    "closed": 600,
+    "sla": 0.96,
+    "attributes": 86,
+    "cdes": 25,
+    "terms": 71
+  },
+  "performance_benchmark": {
+    "headers": [
+      "Measure",
+      "Value",
+      "Basis"
+    ],
+    "rows": [
+      [
+        "Full pipeline build seconds",
+        14.141,
+        "Measured on build host"
+      ],
+      [
+        "Manual analyst hours per day",
+        4,
+        "Scenario assumption"
+      ],
+      [
+        "Automated analyst hours per day",
+        0.25,
+        "Scenario assumption"
+      ],
+      [
+        "Working days per year",
+        250,
+        "Scenario assumption"
+      ],
+      [
+        "Analyst hourly cost EUR",
+        35,
+        "Scenario assumption"
+      ],
+      [
+        "Annual hours released",
+        null,
+        "Scenario estimate"
+      ],
+      [
+        "Annual productivity value EUR",
+        null,
+        "Scenario estimate, not realised savings"
+      ]
+    ]
+  }
+}
